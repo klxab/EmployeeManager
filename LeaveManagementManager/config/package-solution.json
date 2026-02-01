@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "leave-management-manager-client-side-solution",
+    "id": "aa9c0b2f-f311-4bf5-b6a4-13b895af1c57",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "LeaveManagementManager description"
+      },
+      "longDescription": {
+        "default": "LeaveManagementManager description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "leave-management-manager Feature",
+        "description": "The feature that activates elements of the leave-management-manager solution.",
+        "id": "251d96df-e8da-4243-8695-c22aa96b5663",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/leave-management-manager.sppkg"
+  }
+}

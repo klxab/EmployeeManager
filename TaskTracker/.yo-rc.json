@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.1",
+    "libraryName": "task-tracker",
+    "libraryId": "99c55576-4455-46c6-aac0-0ce8d6ee00ce",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "task-tracker",
+    "solutionShortDescription": "task-tracker description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
